@@ -1,0 +1,23 @@
+{
+  "title": "Sharp Dichotomy for Periodic Trajectories, Finite-Order Nondegeneracy, and Algebraic Integrability of Planar Magnetic Billiards",
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {"name": "Peng, Qian", "orcid": "0009-0009-2486-2485"},
+    {"name": "Wu, Peiwei", "orcid": "0009-0008-3096-1669"}
+  ],
+  "description": "<p>We establish a sharp dichotomy governing periodic collision trajectories, finite-order nondegeneracy, and algebraic rigidity of planar magnetic billiards in any constant nonzero magnetic field B &gt; 0 (fixed Larmor radius R<sub>L</sub> = 1/B &gt; 0).</p><p>First, we disprove the unrestricted smooth magnetic Ivrii conjecture: for every B &gt; 0 and every even integer q = 2k &ge; 4, we construct explicit bounded connected C<sup>&infin;</sup> planar tables—built both from opposite faces on k parallel lines and from opposite faces on k concentric circles of strictly nonzero curvature—whose regular magnetic billiard collision map satisfies B<sub>mag</sub><sup>2k</sup> = id with primitive period 2k on a nonempty open two-dimensional subset of the collision section, yielding positive Liouville measure of colliding periodic trajectories (with strictly positive magnetic action &pi;kR<sub>L</sub> on the flat family).</p><p>Second, we prove a self-contained algebraic rigidity theorem for planar magnetic billiards across all B &gt; 0: an irreducible real algebraic curve (not an isotropic line) admitting a nonconstant invariant algebraic divisor on Larmor-center phase space—and in particular a nonconstant rational first integral on center space or a polynomial-in-velocities integral—must be a straight line or a circle.</p><p>Third, we prove the Magnetic Formal-Path Classification Theorem: any finite sequence of transverse magnetic reflections in real formal curve germs inducing the formal identity on Larmor-center space reduces to the empty word strictly via consecutive cancellations and commuting interchanges of parallel straight lines and concentric circles.</p><p>Finally, we deduce a sharp geometric characterization of Taylor-flat returns (even q &ge; 4, full line or circle Taylor jets at every hit, and balanced opposite-side impacts on each support) and prove unconditional finite-order nondegeneracy, countable smooth curve covers, Liouville measure zero, and sharp Hausdorff dimension bounds (1 on the collision section, 2 in the colliding interior flow) for all convex smooth and piecewise-smooth tables, all bounded tables with real-analytic boundary, and all odd periods and period two on arbitrary smooth or piecewise-smooth tables. In the convex and period-restricted cases the return order is bounded by a computable integer N<sub>mag</sub>(q) independent of the table and field (with local O(&epsilon;<sup>1/N<sub>mag</sub>(q)</sup>) near-return bounds), whereas at every even q &ge; 4 real-analytic tables admit arbitrarily large finite return orders.</p>",
+  "keywords": [
+    "magnetic billiards",
+    "Ivrii conjecture",
+    "Safarov-Vassiliev conjecture",
+    "algebraic Birkhoff conjecture",
+    "periodic trajectories",
+    "finite-order nondegeneracy",
+    "differential algebra",
+    "Larmor radius"
+  ],
+  "license": "CC-BY-4.0"
+}
