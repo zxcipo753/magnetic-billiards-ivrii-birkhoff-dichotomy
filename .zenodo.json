@@ -1,23 +1,30 @@
 {
   "title": "Sharp Dichotomy for Periodic Trajectories, Finite-Order Nondegeneracy, and Algebraic Integrability of Planar Magnetic Billiards",
-  "version": "1.1.0",
-  "publication_date": "2026-12-15",
   "upload_type": "publication",
   "publication_type": "preprint",
+  "version": "2.0.0",
+  "publication_date": "2026-12-25",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
   "creators": [
-    {"name": "Peng, Qian", "orcid": "0009-0009-2486-2485"},
-    {"name": "Wu, Peiwei", "orcid": "0009-0008-3096-1669"}
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    }
   ],
-  "description": "<p>We establish a sharp dichotomy governing periodic collision trajectories, finite-order nondegeneracy, and algebraic rigidity of planar magnetic billiards in any constant nonzero magnetic field B &gt; 0 (fixed Larmor radius R<sub>L</sub> = 1/B &gt; 0).</p><p>First, we disprove the unrestricted smooth magnetic Ivrii conjecture: for every B &gt; 0 and every even integer q = 2k &ge; 4, we construct explicit bounded connected C<sup>&infin;</sup> planar tables—built both from opposite faces on k parallel lines and from opposite faces on k concentric circles of strictly nonzero curvature—whose regular magnetic billiard collision map satisfies B<sub>mag</sub><sup>2k</sup> = id with primitive period 2k on a nonempty open two-dimensional subset of the collision section, yielding positive Liouville measure of colliding periodic trajectories (both families have magnetic action &pi;kR<sub>L</sub>).</p><p>Second, we prove a self-contained algebraic rigidity theorem for planar magnetic billiards across all B &gt; 0: an irreducible real algebraic curve (not an isotropic line) admitting a nonconstant invariant algebraic divisor on Larmor-center phase space—and in particular a nonconstant rational first integral on center space or a polynomial-in-velocities integral—must be a straight line or a circle.</p><p>Third, we prove the Magnetic Formal-Path Classification Theorem: any finite sequence of transverse magnetic reflections in real formal curve germs inducing the formal identity on Larmor-center space reduces to the empty word strictly via consecutive cancellations and commuting interchanges of parallel straight lines and concentric circles.</p><p>Finally, we deduce a sharp geometric characterization of Taylor-flat returns (even q &ge; 4, full line or circle Taylor jets at every hit, and balanced opposite-side impacts on each support) and prove unconditional finite-order nondegeneracy, countable smooth curve covers, Liouville measure zero, and sharp Hausdorff dimension bounds (1 on the collision section, 2 in the colliding interior flow, attained in disks for every q &ge; 2, with the regular 1-return set empty in every table) for all convex smooth and piecewise-smooth tables, all bounded tables with real-analytic boundary, and all odd periods and period two on arbitrary smooth or piecewise-smooth tables. In the convex and period-restricted cases the return order is bounded by a computable integer N<sub>mag</sub>(q) independent of the table and field (with local O(&epsilon;<sup>1/N<sub>mag</sub>(q)</sup>) near-return bounds), whereas at every even q &ge; 4 real-analytic tables admit arbitrarily large finite return orders.</p><p><strong>Substantive updates:</strong> adds the explicit moving-position Taylor translation compatibility proof for residue fields in the double-tangency step, proves the exact magnetic action &pi;kR<sub>L</sub> for the concentric-circle counterexample family, refines disk Hausdorff-dimension attainment to q &ge; 2 (noting emptiness of regular 1-returns), separates the optional direct single-reflection Laurent/spiral calculation into an appendix, and expands literature attribution and comparisons (including Qianghao Wu, Bhandari, and Bialy).</p>",
+  "description": "<p>For every nonzero constant magnetic field and every even q ≥ 4, there is a smooth planar billiard with an open set of regular collision states of least period q. On convex or real-analytic tables the periodic collision states have measure zero, as do the states of odd period or period two on any smooth table, and simple connectivity suffices for nullity at every q &lt; 12.</p><p>We classify transverse formal reflection identities: beyond a computable return order depending only on q, the osculating lines and circles already satisfy the cancellation rule for an infinite-order return, and for each even q ≥ 4 the possible actions of these high-order returns over all smooth tables are exactly πmR<sub>L</sub> (m = 2, …, q−2), where R<sub>L</sub> is the Larmor radius. We characterize positive measure by the density of contacts with fixed supports, construct positive-measure periodic sets with empty interior, and prove that a single invariant algebraic divisor in the center plane forces an irreducible algebraic mirror with a smooth real arc to be a line or a circle.</p>",
   "keywords": [
     "magnetic billiards",
     "Ivrii conjecture",
-    "Safarov-Vassiliev conjecture",
-    "algebraic Birkhoff conjecture",
+    "Birkhoff conjecture",
     "periodic trajectories",
-    "finite-order nondegeneracy",
-    "differential algebra",
-    "Larmor radius"
-  ],
-  "license": "CC-BY-4.0"
+    "algebraic integrability",
+    "dynamical systems"
+  ]
 }

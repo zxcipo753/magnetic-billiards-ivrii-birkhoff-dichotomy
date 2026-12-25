@@ -30,40 +30,53 @@
 \newcommand{\im}{\mathrm i}
 \title{Sharp Dichotomy for Periodic Trajectories, Finite-Order Nondegeneracy, and Algebraic Integrability of Planar Magnetic Billiards}
 \author{Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.} \and Peiwei Wu}
-\date{December 15, 2026}
+\date{December 15, 2026; expanded December 25, 2026}
+\hypersetup{pdftitle={Sharp Dichotomy for Periodic Trajectories, Finite-Order Nondegeneracy, and Algebraic Integrability of Planar Magnetic Billiards},pdfauthor={Qian Peng and Peiwei Wu}}
 \begin{document}
 \maketitle
 \begin{abstract}
-A particle moving on oriented circles of a fixed radius can return after exactly
-$2k$ reflections on an open set of initial states, for every $k\ge2$.
-We construct smooth tables with this property using either parallel segments
-or concentric arcs. We classify identities of transverse formal reflections
-by studying the fields of the successive impacts. The classification gives
-finite-order nondegeneracy for convex tables, for analytic tables, and, on
-arbitrary smooth tables, for odd periods and period two. The order is bounded
-computably in terms of the period in the convex and period-restricted cases.
-At a fixed even period at least four it is unbounded over analytic tables.
-An ingredient is a rigidity theorem for a single invariant algebraic divisor
-in the plane of Larmor centers. Its only possible algebraic mirrors are lines
-and circles.
+For every nonzero constant magnetic field and every even $q\ge4$,
+there is a smooth planar billiard with an open set of regular collision states
+of least period $q$. On convex or real-analytic tables the periodic
+collision states have measure zero, as do the states of odd period or
+period two on any smooth table. Simple connectivity suffices for
+nullity at every $q<12$. We classify transverse formal reflection
+identities. Beyond a computable return order depending only on $q$,
+the osculating lines and circles already satisfy the cancellation rule
+for an infinite-order return. For each even $q\ge4$ the possible
+actions of these high-order returns over all smooth tables are exactly
+$\pi m R_L$, $m=2,\ldots,q-2$, where $R_L$ is the Larmor radius. We characterize positive measure by
+the density of contacts with fixed supports and construct positive-measure periodic
+sets with empty interior. We also prove that a single invariant algebraic
+divisor in the center plane forces an irreducible algebraic mirror with
+a smooth real arc to be a line or a circle.
 \end{abstract}
 
 \section{Introduction}
 
-Fix a positive magnetic field $B$ and unit speed. Between reflections the
-velocity turns counterclockwise with angular speed $B$. The radius of a
-free flight is $R_L=1/B$. Does the set of periodic trajectories have measure
-zero? A disk large enough to contain free Larmor circles already illustrates
-why the question must specify collisions. We consider the map $\B$ from
-one incoming collision state to the next. We ask about regular states only.
-Every indicated flight has positive duration, has its open arc in the domain
-and ends transversely in the smooth part of the boundary.
+Can a two-dimensional family of particles return to their initial
+positions and velocities after the same number of reflections?
+A disk containing a full Larmor circle illustrates why the question must
+specify collisions. A particle on such a circle returns without ever
+meeting the wall. We study the map $\B$ from one incoming collision
+state to the next. Free circles are excluded from all periodic-set
+assertions.
+
+Fix unit speed and a constant nonzero magnetic field. Reverse the
+orientation of the plane if necessary, so that the velocity turns
+counterclockwise with angular speed $B>0$. Each free flight has
+radius $R_L=1/B$. A regular itinerary has positive flight times, open
+flight arcs in the table and transverse impacts on smooth boundary pieces.
 
 Throughout, a table is a bounded connected open set
 $\Omega=\operatorname{int}\overline\Omega$ in the plane. A regular boundary
-point has a neighborhood in which the boundary is an embedded graph and the
-table is on one side. For a piecewise smooth boundary we work in the interiors
-of the smooth pieces. An analytic boundary is analytic at \emph{every} point.
+point has a neighborhood in which the boundary is an embedded smooth
+graph and the table lies on one side. Smooth means $C^\infty$ on a
+single open neighborhood, unless finite regularity is specified.
+For a piecewise smooth boundary we use only interiors of smooth pieces.
+An analytic boundary is locally an embedded real-analytic graph at
+\emph{every} point. A $q$-return is a fixed point of $\B^q$, with no
+minimality requirement unless a least or primitive period is specified.
 Absolute periodicity of infinite order means that all Taylor coefficients
 of $\B^q-\id$ vanish at the periodic state. We also call this property
 \emph{flatness of the return}. The order of a nonflat return is the least
@@ -78,7 +91,9 @@ functions is in \cite{RB,BK}. For the corresponding questions about short
 orbits with straight flights see \cite{Ry,Vo,Wo,GK}, and for the role of
 distinct analytic mirrors see \cite{Gl}. The distinction between large
 finite orders and infinite order is important even for the classical
-billiard map \cite{Ca}.
+billiard map. Callis \cite[Theorem~1]{Ca} constructs arbitrarily
+high orders by perturbing the table, with the period allowed to vary.
+Here one can keep the field and the period fixed.
 
 \begin{mainthm}[Open sets of periodic orbits]\label{th:examples}
 For every $B>0$ and $k\ge2$ there are bounded connected $C^\infty$ tables
@@ -86,7 +101,8 @@ $\Omega_k^{\mathrm{flat}}$ and $\Omega_k^{\mathrm{circ}}$ on which a nonempty
 open set in the collision section has primitive period $2k$. The first uses
 opposite faces on $k$ parallel lines. The second uses opposite faces on
 $k$ concentric circles and has strictly nonzero curvature at every impact
-of the family. Both families have action $\pi kR_L$.
+of the family. Both families have action $\pi kR_L$, where action is length minus
+$B$ times signed area.
 \end{mainthm}
 
 Bialy \cite[Theorem~1.1]{Bi} constructs centrally symmetric convex
@@ -110,23 +126,28 @@ $J\in\C[w,\bar w]$ satisfies
  J(W+z,\bar W+z^{-1})=\mu z^m J(W-\tau/z,\bar W-z/\tau)
 \end{equation}
 over $\C(M)$, with $m\in\Z$ and $\mu\in\C(M)^*$. Then $M$ is a line or
-a circle. The same conclusion holds for a nonconstant rational integral
-on center space or a smooth first integral polynomial in the velocities
-and nonconstant on the unit energy surface. Lines and circles admit such
-integrals.
+a circle. The conclusion also holds for a nonconstant rational
+integral on center space, or for a smooth first integral polynomial in
+velocity and nonconstant on the interior unit tangent bundle. In the
+latter case we assume free-flow invariance throughout that bundle over
+a connected open set, continuity up to a reflecting arc of $M$ and the
+reflection law there. Lines and circles admit such integrals.
 \end{mainthm}
 
 Equation \eqref{eq:rel} expresses invariance of the zero divisor on the
 punctured parameter line, with multiplicities. Bialy and Mironov
-\cite{BM} obtained algebraicity and strong restrictions on the offsets
-of a polynomially integrable boundary. For polynomial rigidity with
+\cite{BM} obtained algebraicity and restrictions on the offsets in
+the weak-field regime. Bialy, Mironov and Shalom
+\cite[Theorem~1.1]{BMS} obtained nonsingularity restrictions on the
+offsets in the strong-field regime. For polynomial rigidity with
 geodesic flights see \cite{GP}. Bhandari \cite[Theorem~1.1]{Bh} proves
 disk rigidity for a smooth Jordan boundary when the Larmor radius is
 less than half its maximal embedded tubular radius. Qianghao Wu
 \cite[Theorem~2(a),(b)]{Wu} treats every nonzero constant field.
-His polynomial integral theorem allows a single reflecting $C^1$ arc.
-For several arcs it also places them all on parallel lines or all on
-concentric circles.
+For an integral polynomial in velocity, invariant on the entire
+unit tangent bundle with coefficients continuous up to the reflecting
+arcs, he allows a single $C^1$ arc. Several such arcs must all lie on
+parallel lines or all on concentric circles.
 
 Theorem~\ref{th:rigid} allows more general input on the Larmor-center
 plane. For an algebraic caustic it suffices to know that its divisor
@@ -146,9 +167,11 @@ A formal mirror is a real formal graph with a specified base point and
 tangent. A letter acts by choosing a transverse intersection of a moving
 unit circle with this graph and reflecting the center in the normal at
 that intersection. A word specifies the successive choices at the base
-centers. On a line or a circle the two choices give inverse maps. We may
-interchange neighboring parallel lines or neighboring concentric circles
-while retaining the signs of the choices. We may delete two consecutive
+centers. Transversality gives a unique series for each intersection
+by implicit solution, and each step is locally invertible by reflection
+at the same mark. On a line or a circle the two choices give inverse maps. We may
+interchange two distinct neighboring supports if they are parallel
+lines or concentric circles, retaining the signs of the choices. We may delete consecutive
 inverse choices on the same support, and we may delete two consecutive
 reflections at the very same marked germ and point. The meaning of these
 operations on series is detailed in Section~\ref{sec:fields}.
@@ -174,7 +197,7 @@ any smooth or piecewise smooth table when $q$ is odd or $q=2$.
 The periodic states in these cases are covered by countably many smooth
 curves and have Liouville measure zero. The Hausdorff dimension bounds
 are one on the section and two in the colliding flow. For each $q\ge2$,
-both bounds are attained in disks. For $q=1$ the regular return set is
+both bounds are attained in every disk of radius less than $R_L$. For $q=1$ the regular return set is
 empty in every table.
 \item For convex tables, and for arbitrary tables when $q$ is odd or
 $q=2$, the order is at most a computable $\Nm(q)$ independent of the
@@ -189,23 +212,76 @@ exponent allowed to depend on the table and the set.
 \end{enumerate}
 \end{mainthm}
 
-The two qualifications in the last assertion have the same origin.
-One can change a reflecting face without changing any prescribed number
-of derivatives at a point. A smooth change can even preserve every
-derivative there. Section~\ref{sec:sharp} gives the constructions.
+What can a high but finite return order tell us about the wall?
+At each hit take the osculating circle, using the tangent line at zero
+curvature. Give it the side of the actual solid, that is, the side
+exterior to the table. These oriented supports form the \emph{osculating
+word}. It uses exactly the original positions, tangents and centers.
+At hit $i$ write $\rho_i$ for the first degree at which the boundary graph
+differs from its osculating support in common tangent coordinates,
+and put $\rho=\min_i\rho_i$. Thus $\rho\ge3$, with $\infty$ allowed.
+Write $\ell$ for the return order, including $\infty$ at a flat return.
+
+\newpage
+\begin{mainthm}[Order and osculation]\label{th:contact}
+For each $q$ there are computable integers $N=\Nm(q)\ge3$ and
+$L=L(q)\ge1$ with the following properties at any regular $q$-return.
+\begin{enumerate}
+\item If the osculating word does not reduce to the empty word, then
+$\ell\le N$. This assertion only needs $C^{N+1}$ boundary pieces.
+\item If the word reduces, then $q$ is even, $q\ge4$, and on smooth pieces
+\begin{equation}\label{eq:orders}
+                 \rho-1\ \le\ \ell\ \le\ N+L(\rho-3).
+\end{equation}
+In particular $\ell=\infty$ exactly when $\rho=\infty$ in this case.
+\end{enumerate}
+\end{mainthm}
+
+Thus, at fixed period, unbounded orders force arbitrarily high contact
+at \emph{every} hit. Reduction alone restricts the length.
+
+\begin{mainthm}[Length and action]\label{th:spectrum}
+At any regular $q$-return with reducible osculating word, in particular
+whenever $\ell>\Nm(q)$, the length and magnetic action satisfy
+\begin{equation}\label{eq:spectrum}
+  \operatorname{length}=2\pi mR_L,\qquad \oa=\pi m R_L,\qquad
+                 m\in\{2,\ldots,q-2\}.
+\end{equation}
+For every even $q\ge4$ and every $B>0$, each value occurs on an open
+set of primitive $q$-returns, both with parallel segments and with
+concentric arcs. Each value also occurs at primitive returns of every
+prescribed finite order $\ell\ge2$ on analytic tables.
+\end{mainthm}
+
+On a simply connected table a winding number argument excludes
+single-pencil returns of this kind and gives the uniform order bound
+for $q<12$ (Corollary~\ref{cor:simple}).
+
+Positive measure need not come from an open set. For a line or circle
+$S$ put $E(S)=\{p:\text{the osculating support at }p\text{ is }S\}$
+on the regular boundary, forgetting the side. Density means arclength
+density in the boundary.
+
+\begin{mainthm}[Positive measure]\label{th:density}
+On a smooth or piecewise smooth table the regular $q$-return set has
+positive measure if and only if it contains a state with reducible
+osculating word for which each impact $P_i$ is a density point of
+$E(S_i)$ for its own support $S_i$. Almost every $q$-return has these
+properties. The same statements hold for least period $q$.
+For every even $q\ge4$ and $B>0$ there is a smooth table with a
+positive-measure set of primitive $q$-returns but no open set of
+$q$-returns.
+\end{mainthm}
 
 \paragraph{Plan of proof.}
-The examples use the two ways of moving the center without changing
-one of its coordinates. To prove necessity, we cut an itinerary at a
-center and ask what the marks on one side determine on the other.
-An algebraic impact usually has many conjugate choices. A nonalgebraic
-impact introduces a free parameter unless the two ends of a path determine
-each other. In the algebraic case we track the signs of the permutations
-of the choices. In the other case we vary the first intervening choice
-and compare the two resulting germs near grazing. Both arguments are
-used at shorter lengths in a single induction. Once the end assertions
-are proved, closing a nonempty reduced path would determine an impact up
-to at most two choices, which is impossible.
+Cut an itinerary at a center. How much do the marks on one side
+determine on the other? For algebraic impacts we track the sign of
+the permutation of the conjugate choices. A nonalgebraic impact
+introduces a free parameter unless the two ends determine each other.
+To exclude that dependence we switch the first intervening choice
+and compare the resulting germs near grazing. A single induction
+combines the two arguments. Closure would fix a nontrivial shift or
+rotation, or leave at most two choices for a mark that must have more.
 
 The descent of square classes through towers of fields, the switch of
 two nearby contacts and the joint induction on path length are shared
@@ -219,8 +295,13 @@ plane classes, and prove a four-sheet sign test that includes circular
 cubics and bicircular quartics. Theorem~\ref{th:words} identifies the
 commuting pencils of parallel lines and concentric circles. Their
 opposite faces make the open periodic sets of Theorem~\ref{th:examples}
-possible. Theorem~\ref{th:period} determines when the geometry of the
-table or the period precludes such cancellation.
+possible. Sections~\ref{sec:sharp} and \ref{sec:uniform} pass from
+formal identities to actual returns. The key to a uniform order test is
+that reducibility of the osculating word is a closed condition on
+regular jets, even as a circle flattens to a line.
+Sections~\ref{sec:spectrum} and \ref{sec:density} use the same deletion
+of balanced blocks twice, first to count whole turns and then to
+separate the two impact parameters of a cancelling pair.
 
 \section{The center map and its action}\label{sec:kin}
 
@@ -256,6 +337,9 @@ section, and, with $D=\dd C'/\dd C$,
 In particular $\dd u\,\dd v$ for $C=(u,v)$ is the unsigned collision
 measure $|c|\,\dd s\,\dd\phi$ in this chart. The change from incoming to
 outgoing incidence has the same Jacobian in absolute value.
+In physical coordinates the center area element is
+$R_L|c|\,\dd s_{\rm phys}\,\dd\phi$. We use this relation chart by
+chart. Different incoming states can have the same center.
 
 \begin{prop}\label{prop:action}
 Hold the magnetic field $B$, the unit speed and the reflecting curve
@@ -694,10 +778,8 @@ choices on one line or circle into powers $T^n$, deleting zero powers.
 Each distinct support in a block of parallel lines or concentric circles
 may be brought to the front of that block. Its choice is transported by
 the unchanged $v$ or $d$ and the new horizontal coordinate or angle.
-When using formal maps this is an operation on the complete supporting
-line or circle. No assumption about other physical boundary points is
-involved. The fields on the two sides of such an interchange agree:
-the individual shifts, or the ratios of successive complex center
+The operation uses the complete supporting line or circle. No assumption about other physical boundary points is
+involved. The fields agree across an interchange because the individual shifts, or the ratios of successive complex center
 coordinates relative to the common origin, recover the choices and can
 be used in either order. For a nonzero power the two conjugate shifts or
 multipliers are distinct rational functions on the quadratic cover, so
@@ -745,7 +827,7 @@ This use of the flow is a formal substitution at $\lambda=1$.
 
 Since $U$ divides $V$, the left series in $U$ has coefficients in
 $L(z,c)$. The right side is rational in $U$ of bounded degree over
-$L(z)((c))$. The series is therefore rational over $L(z,c)$:
+$L(z)((c))$. To see that the series is rational over $L(z,c)$,
 solve for a denominator of this degree with constant term one by
 requiring all sufficiently high coefficients of the product to vanish.
 The linear equations have a finite row basis and consistency descends
@@ -778,7 +860,7 @@ extension of $\C(X,Y)$ which is unramified at all affine curve primes
 is trivial. To see this, first use $X$ as variable over
 $\overline{\C(Y)}$. A finite branch value is algebraic over $\C(Y)$,
 so gives a prime after clearing denominators. Extending constants
-does not create ramification there: locally a parameter remains a
+does not create ramification there, since locally a parameter remains a
 parameter after a separable extension of residue constants. A connected
 cover of the line without finite branch values has degree one. Over
 the complex numbers this follows by continuing each root over the
@@ -787,7 +869,7 @@ polynomial growth bound at infinity. For any algebraically closed
 constant field of characteristic zero the same argument applies by
 taking an algebraic closure of a finitely generated field of definition
 inside $\C$. Factorizations and local ramification indices are unchanged
-on further algebraically closed extension: factorization of prescribed
+on further algebraically closed extension, since factorization of prescribed
 degrees is a finite coefficient system, and branch expansions at any
 exceptional value are obtained over the smaller algebraic closure.
 Thus the extension is contained in $\overline{\C(Y)}(X)$. A finite
@@ -818,7 +900,7 @@ lemma, the reverse inclusion being immediate.
 \begin{lemma}[Incidence dichotomy]\label{lem:free}
 Let $E$ be a differential path field at a cut $C$ and adjoin a mark.
 If its displacement is algebraic over $E$, the enlarged field is
-$E(P)$ and finite. Otherwise the incidence is \emph{free}:
+$E(P)$ and finite. Otherwise the incidence is \emph{free}, in the sense that
 \[
  E\otimes_{K_C}H\longrightarrow EH
 \]
@@ -849,7 +931,7 @@ $K_C$.
 We will use regularity of a free extension, namely geometric integrality
 over its base. Disjointness from every finite algebraic extension gives a
 domain after extending to an algebraic closure. Over an algebraically
-closed base any further scalar extension preserves a domain: a proposed
+closed base any further scalar extension preserves a domain, since a proposed
 zero product of two nonzero finite sums would give a finite system of
 coefficient equations and inequations solvable already in that base
 by the maximal-ideal theorem. This also proves the assertion for
@@ -928,8 +1010,7 @@ of the unoriented images at indices $0$ and $2$, or $0$ and $-2$,
 requires different reversal rules. Such a contact is double, as a higher
 contact would force constant curvature $\pm1/2$. Some other root is
 simple. The ordered-pair incidence is consequently irreducible over the
-generic pair. It accounts for all distinct sheets over a generic center:
-a distinct isotropic pair cannot lie on a common unit circle, and the
+generic pair. It accounts for all distinct sheets over a generic center, since a distinct isotropic pair cannot lie on a common unit circle, and the
 center is algebraic over the pair. This proves double transitivity
 (the orbits of ordered pairs correspond to the field factors after
 marking two different roots).
@@ -974,9 +1055,8 @@ classes are zero.
 \end{lemma}
 \begin{proof}
 Use square-free products $p_f,p_g$. On the pencil of centers
-$C=P+(z,1/z)$ in complex coordinates a generic position avoids the
-finitely many fixed singular points and crossings of the odd supports
-in the following sense: its circle contains none of them, since the
+$C=P+(z,1/z)$ in complex coordinates the circle about a generic position contains none of the finitely
+many singular points or crossings of the odd supports. Indeed the
 position is not constrained to a fixed unit circle. A moving multiple
 intersection with a component has $C-P$ normal to that component.
 Differentiating $(C-P)^2=1$ in scalar-product notation also makes it
@@ -1013,7 +1093,7 @@ For a circle the multiplier $\lambda=e^{2\im\alpha}$ satisfies
 The discriminant of this quadratic has the stated class, also at $R=1$
 where $s$ splits into two isotropic lines. The nonconstant $\lambda$
 has infinite multiplicative order. Distinct signs in the same pencil
-are independent over $\F_2$: the largest $c+1$ or the largest $R+1$
+are independent over $\F_2$, since the largest $c+1$ or the largest $R+1$
 in a nonempty finite subset occurs once. The outermost component also
 identifies the direction or the center. In particular a nonempty sum in
 a pencil cannot equal the sign of a support outside it, by
@@ -1076,8 +1156,8 @@ a square root may already have been adjoined farther along the path.
 
 \section{The four-sheet sign calculation}\label{sec:four}
 
-A one-sheet field of degree four has a residual cubic splitting group
-after one other root is marked. In comparing two such fields a sign
+For an incidence of degree four, fixing one root leaves $S_3$
+acting on the other three. In comparing two such fields a sign
 can remain on the shared cut. The particular test needed is
 \begin{equation}\label{eq:sign}
  \delta_M(C)+\delta_M(R_PC)+\delta_M(R_QC)\ne0
@@ -1108,7 +1188,7 @@ equation). There are two or four odd roots, since there must be some
 and their number is even. Each gives exactly one simple ramification
 point. With two, moving them to zero and infinity gives the rational
 parameter $\sqrt X$ after the coordinate change. With four the genus
-is one: lifting a triangulation with the branch values among the
+is one, since lifting a triangulation with the branch values among the
 vertices doubles edges and faces and loses one vertex per branch
 value, giving Euler characteristic $4-4=0$. The same count for the other
 degree-two projection gives the same ramification count.
@@ -1134,11 +1214,11 @@ For any local parameter the squared curvature is
  K=-\frac{(X''Y'-X'Y'')^2}{4(X'Y')^3}.
 \end{equation}
 This is the ordinary determinant formula in complex coordinates.
-It is nonconstant: on a real arc constant squared curvature would
+It is nonconstant, since on a real arc constant squared curvature would
 give constant signed curvature and hence a line or circle. At a finite
 ramification of just one coordinate \eqref{eq:kappa} has a pole of
 order three, and at a finite cusp one of order two by the preceding
-expansion: the numerator before squaring has order two and the
+expansion, in which the numerator before squaring has order two and the
 product in the denominator before cubing has order two. At a common pole of orders $p,r$ it tends to zero, since
 the order is at least $p+r$. When only $Y$ has a pole of order $r$
 and $X-X_0$ has order $a$, its order is $r-a$ with nonzero leading
@@ -1189,7 +1269,7 @@ With $a,b\ne0$, $b=\bar a$, the equation takes the form
 \[
  (X^2-a^2)(Y^2-b^2)+LXY+MX+NY+D_0=0 .
 \]
-The roots at $Y=\infty$ are $\pm a$, necessarily distinct: a repeated
+The roots at $Y=\infty$ are $\pm a$, necessarily distinct since a repeated
 root there would give either a double pole or a singularity there and
 also at its conjugate, impossible by the discriminant count.
 Requiring $A=1$ at both gives $L=-2,N=0$ from the linear term
@@ -1250,7 +1330,7 @@ leading data
  a=-(p^{k-1}+p^{k-2}q+\cdots+q^{k-1}),\qquad b=p^k+ap.
 \]
 The two simple roots $p,q$ lift by formal implicit solution. This
-realizes the generic ordered pair: $a,b$ are independent since $p,q$
+realizes the generic ordered pair because $a,b$ are independent since $p,q$
 are algebraic over them, and the ordered-pair field is irreducible.
 At a lifted root, the tangent scalar product
 $(C_x-x)+(C_y-y)y'$ has leading term
@@ -1265,7 +1345,7 @@ Vandermonde squared gives this leading coefficient. Any remaining
 sheet has multiplicity one, since the total degree on the compactified
 circle is four. It therefore lifts singly, even if at infinity or on
 another branch of a node. One can equivalently use a separating local
-coordinate on the normalization: the permutation sign on the sheets
+coordinate on the normalization, as the permutation sign on the sheets
 is exactly that on the cluster. This reasoning also applies to both
 reflected centers.
 
@@ -1276,7 +1356,7 @@ square. Substitution gives
 \]
 The remaining product modulo squares, up to a constant, is
 $(4p^2+4pq-17q^2)(17p^2-4pq-4q^2)$.
-Both quadratics have distinct roots and no common root: their difference
+Both quadratics have distinct roots and no common root, since their difference
 is $13p^2-8pq+13q^2$, with no real projective roots, whereas the
 quadratics split over the reals.
 
@@ -1288,23 +1368,23 @@ $3p^2+2pq+3q^2$ up to sign. Now
  F(t)=27a^2+392at^3+1424t^6 .
 \]
 For $a=-(p+q)(p^2+q^2)$ put $H=(3p^2+2pq+3q^2)F(p)F(q)$.
-For an explicit coprimality check, reduce $H(p,1)$ modulo five.
-Its descending coefficients are
+It suffices to follow the
+residual quadratic alone. Set $q=1$ and $g=3p^2+2p+3$. Modulo $g$ we
+have $a=2p(p+1)/3$, $(p+1)^2=4p/3$, whence
 \[
- (-1,1,-1,2,2,2,-1,-1,-1,2,2,2,-1,1,-1).
+ F(1)=27a^2+392a+1424\equiv \tfrac{704}{9}(p+15)\pmod g.
 \]
-Starting with this polynomial and its derivative, ordinary successive
-remainders modulo five have degree and leading coefficient pairs
-\[
- (14,-1),(13,1),(11,2),(10,-2),(9,1),(8,2),
- (4,2),(3,-2),(2,1),(0,-1).
-\]
-The leading degree is preserved, so the resultant with the derivative
-is nonzero in characteristic zero. Thus here too the leading product
-is nonsquare in $\C(p,q)$. A square Laurent series has square leading
-coefficient. This proves \eqref{eq:sign}.
+Neither nonreal root of $g$ is a zero of $F(1)$. Interchanging $p,q$
+gives the same conclusion for $F(p)$ by homogeneity. Thus each of the
+two lines of the residual discriminant occurs exactly once in $H$.
+A square Laurent series has square leading coefficient. This proves \eqref{eq:sign}.
 
 \section{Specializing a nonalgebraic impact}\label{sec:spec}
+
+For an algebraic mark, a conjugate gives a second sheet over the
+same center. For a nonalgebraic mark we will produce a second choice by
+bringing two nearby intersections together. The distinction is that
+the second choice can now be transcendental over the first.
 
 The difficulty with smooth mirrors is that an individual jet field
 may have arbitrarily large transcendence degree. We will only compare
@@ -1362,7 +1442,7 @@ algebraic branches. Recenter the graph by a tangential increment $s$
 and vary $\nu$ from zero. Transport $E$ by its two-variable Taylor
 homomorphism in the increments of $C$. The result embeds the free
 incidence with this background. Here and below embedding can be checked
-on finite subfields: in residue at $\nu=0$ we have all the original
+on finite subfields by observing that the residue at $\nu=0$ gives the original
 tangent data and independent relative basis values by further setting
 $s=0$. The vanishing angle supplies one more independent variable.
 Indeed lifts of algebraically independent residues together with a
@@ -1371,7 +1451,7 @@ lowest power. This recovers the full dimension of the free product.
 For algebraic entries one first includes the finite equations and
 their coefficients, clearing denominators. A nonzero kernel of a
 specialization of a finitely generated domain lowers transcendence
-degree: lifts of an independent list in the quotient together with a
+degree, since lifts of an independent list in the quotient together with a
 nonzero element of the kernel are independent by dividing a putative
 relation by its lowest power of that element. This proves the stated
 dimension test. The individual incidence is geometrically integral
@@ -1388,7 +1468,7 @@ order in $\nu$, then in $s$. The coefficients of the near marks use
 only the original tangent data and algebraic extensions of them,
 whereas the initial background basis is independent over those data.
 In particular the second position is transcendental over the first
-incidence with background: its two coordinates add two dimensions over
+incidence with background, since its two coordinates add two dimensions over
 the first individual field and the common center adds only one.
 
 \subsection{A comparison at a tangent center}
@@ -1399,7 +1479,7 @@ invertible differential change of coordinates. Let $P,Q$ be nonalgebraic
 marks separately free over $E$ at $C,C'$, respectively. Suppose the
 joint field is finite over both singly marked fields. Assume that
 $C'=C$ or that $C'$ is given by an algebraic local change of center
-coordinates, finite in both directions. Then:
+coordinates, finite in both directions. The following conclusions hold.
 \begin{enumerate}
 \item If $C'=C$, the marks coincide.
 \item If the change is defined over a field $E_0\subset E$ finite over
@@ -1421,8 +1501,7 @@ extended discrete valuation, with uniformizer $\pi$, write $r=\pi^e U$.
 The unit has an $e$th root by successive coefficient solution, so one
 can use $r^{1/e}$ as uniformizer and expand every element by subtracting
 successive residue coefficients. For the discrete valuation assertion
-one can take the integral closure of the power series valuation ring:
-it is finite since a basis of integral elements and its trace-dual
+take the integral closure of the power series valuation ring. Finiteness follows since a basis of integral elements and its trace-dual
 bound it between two finite free lattices. Its localizations at maximal
 ideals are discrete valuation rings. Indeed in a one-dimensional
 Noetherian normal local domain with maximal ideal $\mathfrak m$,
@@ -1443,12 +1522,12 @@ separable lift.
 Write $C'_0(s)$ for the limiting center. It is a nonalgebraic
 parametrized curve even over the enlarged coefficient field. For $C$
 this follows by Taylor independence and recovery of $P$ from its
-offset. For $C'$ it follows by finiteness in both directions: the
+offset. For $C'$ it follows by finiteness in both directions, since the
 coefficients defining the algebraic change are over the original
 constants, and the generic centers avoid their exceptional loci.
 In particular neither coordinate is constant. The coordinates of
-$Q$ have phase differential of rank one. They cannot have a pole:
-if $Q_1-C'_1$ has a pole, then $Q_2-C'_2$ has positive order by
+$Q$ have phase differential of rank one. To exclude a pole, suppose first that
+$Q_1-C'_1$ has a pole. Then $Q_2-C'_2$ has positive order by
 incidence in complex coordinates. In
 $\partial_r Q_1\,\partial_s Q_2-\partial_s Q_1\,\partial_r Q_2$
 the first product has strictly smaller order and nonzero leading
@@ -1456,8 +1535,7 @@ term. The other pole is excluded symmetrically. A constant limiting
 position would put $C'_0$ on a fixed unit circle, also impossible.
 
 Choose a regular projection $(X,Y)$ of the limiting mark with
-$\partial_s X_0\ne0$. The full mark lies on the recentered limiting
-graph:
+$\partial_s X_0\ne0$. The full mark then satisfies the recentered graph equation
 \begin{equation}\label{eq:restore}
  Y=\sum_{j\ge0}\frac{(\mathcal L^jY_0)}{j!}(X-X_0)^j,\qquad
  \mathcal L=(\partial_s X_0)^{-1}\partial_s .
@@ -1483,7 +1561,7 @@ just proved.
 At tangency $Q_0-C'_0$ is one of the two unit normals to $C'_0$,
 by differentiating incidence. Hence $Q_0$ and all its graph derivatives
 are recovered algebraically from the jets of $C'_0$. The contact is
-ordinary: if its curvature in the chosen normal were identically one,
+ordinary, since if its curvature in the chosen normal were identically one,
 the center offset would be stationary. This also follows by
 differentiating the offset and using that both curves move.
 Consequently the two possible near solutions have expansions from
@@ -1513,7 +1591,7 @@ We can use the original graph position and $\nu$ as coordinates there.
 
 Hold the original marked point fixed and
 vary its angle $\nu$. The selected point on the antipodal graph must
-move: two fixed distinct positions allow only finitely many centers.
+move, since two fixed distinct positions allow only finitely many centers.
 Its graph increment thus has positive finite order. Taylor independence
 on this offset gives two independent position coordinates over the
 initial individual field, whereas the varying center supplies only one.
@@ -1536,6 +1614,11 @@ forces equality. Thus the degree is one in each direction.
 \end{proof}
 
 \section{Switching an intervening choice}\label{sec:switch}
+
+Suppose a mark at one end determines the mark at the other end once
+the middle is fixed. Changing the first middle mark while holding the
+far end fixed would then give a correspondence between two copies of
+the near end. We test this correspondence at a fold.
 
 Consider a reduced path $A M U B$ with nonalgebraic ends and put
 $G=E_U$. At the cut $C$ between $M$ and $U$ let $H$ be the field
@@ -1614,7 +1697,7 @@ For algebraic $M$ take $E_0=HH'$, finite over both incoming center
 fields. Lemma~\ref{lem:compare} gives algebraicity of $Q$ over
 $E_0(\jfield_A)$. Vary $C_-$ on its circle with $P$ and all its jets
 fixed. The elements of $E_0$ then vary algebraically in the circle
-parameter: at the generic point their separable equations lift uniquely
+parameter, since at the generic point their separable equations lift uniquely
 under Taylor translation. The same holds for $Q$. If the latter moved,
 its two coordinates on the recentered nonalgebraic graph would be
 independent over the initial coefficients by Taylor independence.
@@ -1627,7 +1710,7 @@ $\widetilde E$ in the common field $\widetilde F$ of
 linearity and the product rule, killing the base. Differentials of a
 transcendence basis form a basis by separability. Write $P=(x,f(x))$
 and $f_i=f^{(i)}(x)$. The elements $x,f_0,f_1,\ldots$ are algebraically
-independent: a first algebraic dependence would express all higher
+independent, since a first algebraic dependence would express all higher
 derivatives in the finite field of the first dependent jet by implicit
 differentiation. By freeness the only relative differential relation
 is the differentiated incidence at fixed center. Hence
@@ -1660,7 +1743,7 @@ The conclusion of Lemma~\ref{lem:conormal} is impossible.
 \end{lemma}
 \begin{proof}
 The conormal identity holds throughout the formal variation. Hence
-the comparison maps a germ of a unit circle to a unit circle: the
+the comparison maps a germ of a unit circle to a unit circle because the
 second marking is constant along the first circle, by the differential
 identity. The radius direction is generic over the comparison data
 by freeness of $A$, so the squared curvature identity holds for all
@@ -1909,23 +1992,37 @@ the full generic product for the initial data of \eqref{eq:switched}.
 Equivalently one may first use the free second $M$ incidence over the
 first with $G$, then the free $A$ incidence. Regularity ensures a domain
 at these steps. Thus no nonzero denominator in the switched formula
-vanishes identically in $R$, and the generic Laurent identities on
-$\nu=0$ apply in this embedding.
+vanishes identically in $R$.
 
-For clarity, one need not substitute a possible pole into the power
+It remains to check that specializing the Laurent coefficients gives
+the same branch as lifting the transverse root. On $\nu=0$ the
+embedding of $E^0(\jfield_A^0)$ into $k_1$ just obtained takes the
+derivation $\delta$ to $\dd/\dd s$. For the middle jets this is Taylor
+translation, and for $G$ it is the chain rule in \eqref{eq:tangentder}.
+For the limiting $A$ mark differentiate its incidence equation and the
+graph jets. The graph-coordinate derivative is determined uniquely
+because $a$ is nonzero in $k_1$, so the incidence is transverse there.
+The jet derivatives then follow by the chain rule. Thus the embedding
+commutes with the recentering in \eqref{eq:restore}. It preserves
+the first nonzero coefficient of each denominator, so Laurent division
+and the recursive transverse solution commute with it as well.
+
+One need not substitute a possible pole into the power
 series of the $A$ graph. The two near graph coordinates above a center
 are formal series in its two fold coordinates with the second coordinate
 replaced by its square root. Their sum and product are even in that root,
 and their difference is the root times a unit. They give a monic
 quadratic with discriminant $D_A$ times a square unit. On $C_+$ the
-switched graph coordinate satisfies this quadratic over $k_1((\nu))$:
-its residue is the selected simple root there, and the transverse
-Taylor solution just proved is its unique lift. Since the coordinate
-is meromorphic in $R$, the polynomial identity holds in $\Frac R$.
+switched graph coordinate satisfies this quadratic over $k_1((\nu))$,
+since its residue is the selected simple root there, and the transverse
+Taylor solution just identified is its unique lift. The coefficients
+of the quadratic already lie in $R$ by substitution
+of the center increments. Since the coordinate is meromorphic in $R$,
+injectivity gives the polynomial identity in $\Frac R$.
 This proves \eqref{eq:joint}.
 
 But \eqref{eq:unip} gives a nonzero linear coefficient in $r$ in
-$D_A(C_+)$: the projected first displacement of $T^2$ is a nonzero
+$D_A(C_+)$ because the projected first displacement of $T^2$ is a nonzero
 multiple of the $M$ offset tangent, which $\dd D_A$ does not annihilate.
 The initial $D_A(C_-)=a^2$ has no linear part. A series of total order
 one cannot be a square in the fraction field, since total orders
@@ -1981,7 +2078,7 @@ point. Both contradict nonalgebraicity.
 
 There remains a possible sign reversal of a \emph{rational} normal.
 Write $v=A/B_0$ in lowest terms. It is a unit real normal, in the
-sense $v v^*=1$: the other possible constant sign is excluded by
+sense $v v^*=1$, since the other possible constant sign is excluded by
 evaluation at a regular real point, where the product is positive.
 Thus $A,B_0$ have equal total degree $d$ by unique factorization.
 A constant cannot reverse sign. For a free variable $t$ the polynomial
@@ -2048,7 +2145,7 @@ Choose $w_1^2=a(P)b$ in $E(P)$. Its conjugates $w_i$ indexed by the
 sheets satisfy $w_i^2=a_i b$ equivariantly. The classes of $a_i/a_j$
 in $N$ lie in the kernel to $NE$. Filter this kernel by the successive
 fields. A regular step kills nothing, and neither does a symmetric
-sheet of degree at least three: the only index-two subgroup of $S_m$
+sheet of degree at least three, since the only index-two subgroup of $S_m$
 is the alternating group, whereas a point stabilizer contains an odd
 permutation. Each quadratic step kills at most one dimension over
 $\F_2$, by writing a possible square root as $x+y\sqrt d$.
@@ -2085,7 +2182,7 @@ ordered-pair field. The ratios $r_{ij}=w_{ij}/w_{ji}$ have inverse
 under reversal and their products on triangles are signs, independent
 of the ordered triple by symmetry. Multiplying all ratios by that
 sign makes the products one. With $r_{ii}=1$ this yields
-$r_{ij}=c_i/c_j$ equivariantly: take $c_i=\sum_j r_{ij} x_j^l$
+$r_{ij}=c_i/c_j$ equivariantly by taking $c_i=\sum_j r_{ij} x_j^l$
 for a common exponent making one, hence every, sum nonzero.
 Thus $a_i/b_i=Hc_i^2$ with $H\in K^*$.
 Dividing the corresponding roots by $c_i$ gives equivariant
@@ -2107,7 +2204,7 @@ equal to a constant sign. The preceding sum construction gives
 $b_i/b_j=c_i^2/c_j^2$ with new equivariant $c_i$, proving descent.
 \end{proof}
 
-A plane function of either incident center has the required even order:
+A plane function of either incident center has the required even order because
 the center map on the marked space has ramification index two along
 the tangent section, and reflection at the mark preserves that section.
 We use a visible ordinary section from Proposition~\ref{prop:group}.
@@ -2143,6 +2240,12 @@ Lemma~\ref{lem:tower}. At length $n\ge2$ we first prove (I) for
 nonalgebraic ends, then (II), then the algebraic part of (I), and
 finally (III). We give the details of the field comparisons in this
 order.
+
+The reason for keeping (III) in this induction is already visible
+with three letters. If the middle choice is quadratic, two different
+end signs might agree after adjoining its square root. Taking the norm
+only puts a class in the kernel for the remaining interval. Assertion
+(III) describes that kernel before the next comparison is made.
 
 \subsection{The free ends}
 Suppose a nonalgebraic end fails to be free. If the other end were
@@ -2231,7 +2334,7 @@ transposition with a fixed point, reducing to the preceding case.
 All three-cycles generate the alternating group by pairing
 transpositions. This proves the assertion, including the small groups.
 The residual discriminant is the original sign because deleting a
-known root removes a square. Therefore the two signs would agree:
+known root removes a square. Equality of the two signs would give
 \[
           \delta_A(C_{\rm in})=\delta_D(C_{\rm out})
                           \quad\text{in }\scl(E_I).
@@ -2252,7 +2355,7 @@ noncircular offset or the extreme component of a pencil,
 $f$ must be a sum in the pencil of $L$. It is unchanged at the next
 cut by the explicit shifts. Removing the quadratic extension from
 the equality adds at most $\delta_L$ at this new cut.
-Consequently the new sum still contains $A$: encountering $A$ itself
+Consequently the new sum still contains $A$, since encountering $A$ itself
 after only members of its pencil would have permitted a combination
 in the original word, contrary to reduction. This proves the induction
 through the middle.
@@ -2295,7 +2398,7 @@ bringing its letter first. The joint induction is complete.
 \subsection{The closing contradiction}
 If a nonempty reduced word acted identically, both centers bounding
 its first letter would belong to the suffix field. For a line or circle
-this contradicts the full quadratic choice in (I): the conjugate powers
+this contradicts the full quadratic choice in (I), since the conjugate powers
 are inverses and never agree identically, by the nonzero shift or
 nonconstant multiplier. For any other first mark the two centers are
 distinct by transversality. Their two unit circles have at most two
@@ -2307,6 +2410,21 @@ map by \eqref{eq:mirror} and the explicit shifts. This proves
 Theorem~\ref{th:words}.
 
 \section{From formal words to colliding trajectories}\label{sec:sharp}
+
+We first prove the pointwise assertions of Theorem~\ref{th:period}.
+We will frequently use one description of reduction for standard
+supports. A block of a single pencil is \emph{balanced} if each support
+occurs equally often with its two signs. A word of signed lines and
+circles reduces precisely when it can be emptied by repeatedly deleting
+a nonempty contiguous balanced block in one pencil. Indeed a balanced
+block can be sorted and cancelled. Conversely, record each maximal
+block by its vector of exponent sums. Until a block disappears, swaps
+and cancellations preserve its vector and cannot carry a letter across
+a different pencil. The first disappearing block therefore had zero
+vector. Delete it at once and repeat, merging newly adjacent blocks in
+the same pencil. Equivalently, one can sum the vectors from left to
+right, merging like neighboring pencils and erasing zero vectors. The
+result is unchanged by either elementary operation.
 
 At a regular periodic state the successive intersections are uniquely
 defined in their graph charts by transversality. The interiors of
@@ -2414,7 +2532,8 @@ one derivative of the graph. Thus each center map agrees through
 degree $2m-2$. Composition preserves that agreement. The resulting
 analytic table has return order at least $2m-1$ and finite by the
 previous paragraph. This works at every fixed $2k\ge4$ and at any
-field by dilation. In particular analyticity cannot be used as a
+field by dilation. Section~\ref{sec:spectrum} will prescribe the order
+exactly by changing just one of the ovals. In particular analyticity cannot be used as a
 finite list of local conditions replacing convexity in a uniform
 order test.
 
@@ -2450,7 +2569,8 @@ $d\in(1-R,1+R)$ that reach the boundary advance by $-2\alpha(d;R)$
 at every hit, since every outgoing arc initially enters the disk and
 the two circles have just two intersections. As $d$ moves between
 the endpoints, $\alpha$ runs from $\pi$ to zero continuously. For
-any $q\ge2$ choose $\alpha=\pi/q$. The circle of centers at that
+any $q\ge2$ choose $\alpha=\pi-\pi/q$, so the advance is $2\pi/q$
+modulo $2\pi$. The circle of centers at that
 distance gives a one-dimensional family of primitive period $q$.
 Suspending a short positive time interval gives a two-dimensional
 family because the velocity angle changes at nonzero speed at fixed
@@ -2458,79 +2578,88 @@ center. Thus the disk attains both bounds for each $q\ge2$.
 
 \section{A terminating order test}\label{sec:uniform}
 
-We prove the uniform part of Theorem~\ref{th:period} without any
-bounds on the derivatives, diameter, or incidence angles of the table.
-The test deliberately retains only a few necessary geometric conditions.
-A sequence of ever higher contacts could degenerate completely if one
-took ordinary limits of the base orbits.
+We prove Theorem~\ref{th:contact} and the uniform assertions of
+Theorem~\ref{th:period}. Taking limits of increasingly flat returns
+could lose transversality, separation of impacts or even a center
+chart. Instead we encode failure of the desired conclusion by finitely
+many \emph{strict} tests. We first force reduction of the osculating
+word and stationarity of the curvature at every hit. A polynomial
+estimate then controls all higher contact orders at once.
 
-\subsection{Polynomial equations}
-For each $j\ge2$ take two formal variables $\xi=(\xi_1,\xi_2)$ and
-unknown real polynomials of degree at most $j$ for the two coordinates
-of $C_0,\ldots,C_q,P_1,\ldots,P_q$. Put $N_i=J_0(C_i-C_{i-1})$.
-Impose through total degree $j$
-\begin{equation}\label{eq:test}
- |P_i-C_{i-1}|^2=|P_i-C_i|^2=1,\qquad C_q=C_0 .
-\end{equation}
-Impose through degree $j-1$
-\begin{equation}\label{eq:tangent}
- N_i\cdot\partial_lP_i=0,\qquad l=1,2 .
-\end{equation}
-The chord of the centers is tangent to the mirror. Its quarter turn
-annihilates the position derivatives.
+\subsection{A test on regular jets}
+Fix $q$. For $j\ge3$ take polynomial jets in two variables
+$\xi=(\xi_1,\xi_2)$ through total degree $j$ of centers
+$C_0,\ldots,C_q$ and positions $P_1,\ldots,P_q$. Put
+$N_i=J_0(C_i-C_{i-1})$. Impose
+\begin{align}
+ |P_i-C_{i-1}|^2=|P_i-C_i|^2&=1,\quad C_q=C_0
+                  &&\text{through degree }j,\label{eq:test}\\
+ N_i\cdot\partial_lP_i&=0\quad(l=1,2)
+                  &&\text{through degree }j-1.\label{eq:tangent}
+\end{align}
 At zero require
 \begin{gather}
  (\det\dd C_0)^2>0,\qquad |N_i|^2>0,\qquad
-       \sum_l|\partial_l P_i|^2>0,\label{eq:str}\\
+           \sum_l|\partial_l P_i|^2>0,\label{eq:str}\\
  |P_i-P_h|^2>0\quad\text{or}\quad N_i\cdot N_h>0
-                               \qquad(i<h).\notag
+                                      \qquad(i<h).\notag
 \end{gather}
-For $q=2$ or $q$ odd these are the entire test. For even $q\ge4$ add
-a vector $O$ with $N_i\cdot(O-P_i)<0$ at zero, and scalar polynomial
-unknowns $H_{il}$ of degree at most $j$ with
-\begin{equation}\label{eq:conv}
-            -N_i\cdot\partial_l^2 P_i=H_{il}^2
-                         \quad\text{through degree }j-2.
+A regular return identical through degree $j$ provides these jets on
+$C^{j+1}$ pieces by Section~\ref{sec:kin}. In particular the solid
+side is the same at repeated visits to a point.
+
+For each $i$ choose $l$ with $V=\partial_lP_i(0)\ne0$ and write
+$U=\partial_l^2P_i(0)$, $Z=\partial_l^3P_i(0)$. Use the polynomial
+in a plane variable $X$
+\begin{equation}\label{eq:osc}
+ F_i(X)=2|V|^2N_i\cdot(X-P_i)-(N_i\cdot U)|X-P_i|^2
+       =a_i|X|^2+2b_i\cdot X+c_i ,
 \end{equation}
-One can take $O$ constant or allow an unknown polynomial vector, since
-only its value at zero is used. All equations and strict sign conditions
-have rational coefficients.
+where the terms on the left use values at zero. Its gradient at $P_i$
+points into the solid, and its first two derivatives along the impact
+curve vanish there. Thus for actual jets this is the oriented
+osculating circle or line. Changing the regular impact parameter multiplies $F_i$ by a positive
+scalar, since $N_i$ annihilates the tangent. The coefficient vector
+is nonzero, as is
+$(a_i,b_i)$. For the same choice of $l$ put
+\begin{equation}\label{eq:W}
+ W_i=|V|^2\det(V,Z)-3(V\cdot U)\det(V,U).
+\end{equation}
+This is $|V|^5$ times the derivative of signed curvature with respect
+to the chosen parameter, by differentiating $\det(V,U)/|V|^3$.
 
-A regular return identical to degree $j$ gives these jets on a
-$C^{j+1}$ table, in the convex case taking $O$ interior.
-For \eqref{eq:conv} parametrize a boundary graph by $p(s)$ and
-write $P_i=p(s_i(\xi))$, $N_i=b_i(\xi)n(s_i(\xi))$ with $n$ the
-solid unit normal and $b_i>0$. Then
-\[
- -N_i\cdot\partial_l^2P_i
-     =b_i\,(-n\cdot p'')(s_i)\,(\partial_l s_i)^2 .
-\]
-The middle factor before composition is a nonnegative one-variable
-function. Its jet through degree $j-2$ is zero or has positive leading
-coefficient of even order, by nonnegativity on both sides. It is a
-square to that order: remove the even power and solve for the square
-root of the positive unit recursively. The same unit argument applies
-to $b_i$. This proves necessity including points of zero curvature.
+Two letters belong to one pencil precisely when $(a_i,b_i)$ and
+$(a_h,b_h)$ are proportional. This includes two lines. Inverse
+letters have negatively proportional \emph{full} coefficient vectors,
+and conversely. Proportionality is the vanishing of all two-row minors.
+Under proportionality the dot product of the two full vectors cannot
+vanish, so failure of negative proportionality is expressed by a
+nonzero minor or a positive dot product. Thus failure of reduction is
+a finite Boolean combination using only conjunctions and disjunctions
+of strict polynomial inequalities. Indeed, list the finitely many ways
+to delete balanced blocks, specifying pairings within them as in
+Section~\ref{sec:sharp}. Each proposed history must fail at least one
+of its pencil or inverse tests. This description avoids division by
+curvature at a line.
 
-There is no simultaneous solution of the differential identities by
-real formal series with the strict tests at zero. Indeed use a component
-of $P_i$ with nonzero differential as one local variable. By
-\eqref{eq:tangent} both derivatives are in a one-dimensional kernel,
-so the other component depends only on this variable. This reconstructs
-a formal mirror tangent to $C_i-C_{i-1}$. The two unit equations imply
+Complete the test by requiring either failure of reduction or
+$\sum_i W_i^2>0$, taking the union over the choices of nonzero $V$.
+All tests have rational coefficients. There is no simultaneous
+solution by real formal series. To see this, at each hit take a
+component of $P_i$ with nonzero differential as one local variable.
+By \eqref{eq:tangent} the other component depends only on that
+variable, since both derivatives lie in the same one-dimensional
+kernel. This reconstructs a formal mirror tangent to $C_i-C_{i-1}$.
+The two unit equations give
 \[
  (C_{i-1}-P_i)\cdot(C_i-C_{i-1})=-|C_i-C_{i-1}|^2/2 .
 \]
-Thus the mark is transverse and \eqref{eq:mirror} holds. The initial
-center is a coordinate system, hence the return is a formal identity.
-The condition on coincident points in \eqref{eq:str} excludes a
-cancellation at an unchanged cut by \eqref{eq:solid} and the argument
-of Section~\ref{sec:sharp}. This already suffices for odd $q$ and
-$q=2$. In the other cases opposite line sides contradict the strict
-test at $O$. For opposite circle sides one of the two marks would have
-$N_i\cdot\partial_l^2P_i>0$ at zero for a nonzero $\partial_lP_i$,
-by differentiating the circle equation twice. This contradicts
-\eqref{eq:conv}.
+Consequently the mark is transverse and \eqref{eq:mirror} holds.
+The initial center is a coordinate system, so the return is a formal
+identity. The proof in Section~\ref{sec:sharp} excludes a cancellation
+at an unchanged cut using just \eqref{eq:str}. Hence all mirrors are
+formally lines or circles, with reducible signs, and every $W_i$ is
+zero. This contradicts the last test.
 
 \subsection{Real specialization and effective elimination}
 We include the real-algebra argument since ordinary finite-dimensional
@@ -2564,7 +2693,7 @@ given by
 is the sum of $\operatorname{sign}g$ over the real roots of $S$.
 Indeed the algebra splits into real and conjugate-pair factors.
 A real factor contributes the indicated sign and a nonreal factor
-contributes zero: in the basis $1,\im$ its nonzero form has negative
+contributes zero, since in the basis $1,\im$ its nonzero form has negative
 determinant. Compute the matrix by polynomial division and diagonalize
 by completing squares, using a sum of two basis vectors if only an
 off-diagonal entry is nonzero. Taking $g$ to be every product of test
@@ -2613,7 +2742,7 @@ ring over the localized ring of entries through order $b$ in all the
 higher entries transcendental over their predecessors. Generation follows
 by the differentiated equations in order, and independence by taking
 the last variable in a proposed relation. The localized finite ring
-has a finite presentation: its defining ideal in finitely many variables
+has a finite presentation, since its defining ideal in finitely many variables
 is finitely generated. For example take leading monomials in graded
 lexicographic order, use the same coordinatewise subsequence argument
 for their finitely many minimal exponents, and cancel leading monomials
@@ -2624,7 +2753,7 @@ remaining polynomial variables and restrict to $R$.
 \end{proof}
 
 \subsection{Termination}
-If arbitrarily large tests were feasible, take solutions of increasing
+If tests of arbitrarily large order were feasible, take solutions of increasing
 orders and pad unused coefficients with zeros. Choose a diagonal
 subsequence on which the sign of each rational polynomial in finitely
 many coefficient slots is eventually constant. There are only countably
@@ -2653,11 +2782,86 @@ zero, contradicting the formal impossibility. In particular this
 step does not assume that countably many finitely satisfiable strict
 inequalities have a simultaneous real solution.
 
-Define $\Nm(q)$ by testing $j=2,3,\ldots$ with
+Define $\Nm(q)$ by testing $j=3,4,\ldots$ with
 Lemma~\ref{lem:signs} and returning the first infeasible index.
-The proof gives termination and independence of the table and $B$.
-The use of degree $j$ jets needs only $C^{j+1}$ boundary graphs.
-No growth estimate for this integer is asserted.
+The argument gives termination and independence of the table and $B$.
+At order greater than $N=\Nm(q)$ the osculating word therefore reduces
+and every $W_i$ vanishes. The same unchanged-cut argument applies to
+the osculating model, so reduction forces even $q\ge4$. Opposite line
+or circle sides in that model are already excluded by convexity using
+only the first two boundary derivatives, as in Section~\ref{sec:sharp}.
+This proves the uniform order assertion of Theorem~\ref{th:period}
+with $C^{N+1}$ pieces. No growth estimate for $N$ is needed.
+
+\subsection{Comparing the two orders}
+Assume now that the osculating word reduces. The complete supporting
+lines and circles produce an identity of center germs by the explicit
+shifts. A graph error of order $\rho_i$ changes the implicit position
+only at order $\rho_i$ or higher. The tangent in \eqref{eq:mirror}
+costs one derivative. Composing gives $\ell\ge\rho-1$, also for
+infinite contact.
+
+Here is the converse estimate. Fix one choice of directions $l$ in
+\eqref{eq:W}. On the space of jets of order $N$, retain the incidence
+and tangency equations, \eqref{eq:str} and the nonzero $V$ tests.
+Omit the closing equation and the last failure test. Write
+\[
+ G=\sum_{|\alpha|\le N}|[\xi^\alpha](C_q-C_0)|^2,\qquad
+ H=\sum_i W_i^2 .
+\]
+The infeasibility just proved gives $G=0\Rightarrow H=0$.
+There is a computable $L$, uniform over this jet space, such that
+locally on it
+\begin{equation}\label{eq:powerbound}
+                         H^L\le {\rm const}\,G .
+\end{equation}
+We give the elimination argument to distinguish the uniform exponent
+from the local constant. For $b\ge1$ bound the jet norm by $b$ and
+replace each strict test $p>0$ by $p\ge1/b$, retaining disjunctions.
+These compact sets exhaust the space and each point has a relative
+neighborhood in one of them. On such a set let $u(t)$ be the maximum
+of $H$ subject to $G\le t$, using zero for an empty set. Compactness
+gives $u(t)\to0$ as $t\downarrow0$. Its graph, with $b$ still a
+parameter, is described by finitely many polynomial sign tests by
+Lemma~\ref{lem:signs}, using negation for universal quantifiers.
+
+Fix $b$ and discard identically zero polynomials in this description.
+At each graph point with $t>0$ one of the remaining polynomials
+$P(t,u)$ vanishes, since otherwise the graph would contain an open set.
+Remove any common power of $t$ from $P$. Then $P(0,u)$ is a nonzero
+polynomial. At a zero near the origin,
+$|P(0,u)|\le C t$, while $|P(0,u)|\ge c |u|^a$ for small $u$, with
+$a$ the order of $P(0,u)$ at zero. The case $a=0$ gives no such zeros
+sufficiently near the origin. Taking $L$ to be at least one and at
+least all the degrees in $u$ before specializing $b$, over all
+direction choices, proves \eqref{eq:powerbound} for small $G$.
+Compactness handles the rest. This prescription computes $L$ using
+only $q$.
+
+For comparison, the effective \L ojasiewicz inequality of Basu and
+Mohammad-Nezhad \cite[Theorem~2.2]{BN} allows the explicit choice
+$L=64^{2(n+7)}$ once $N$ is known. Indeed there are
+$n=(4q+2)\binom{N+2}{2}$ real jet coordinates. On each compact set
+above the defining tests and the graphs of $G,H$ have degree at most
+eight, since $W_i$ has degree four. A larger exponent is harmless
+on a compact set.
+
+Apply \eqref{eq:powerbound} to jets recentered at nearby initial
+centers $\xi$ on the same physical itinerary. Here $C_0$ is the
+initial center variable. All retained tests persist locally, and the
+jets lie in one of the compact sets above. If $N<\ell<\infty$, Taylor
+expansion gives $G=O(|\xi|^{2(\ell-N)})$. At a hit of minimal finite
+contact, write the two graphs in tangent coordinates. A first
+difference $a x^\rho$, $a\ne0$, gives a first curvature difference
+$a\rho(\rho-1)x^{\rho-2}$ up to orientation, since the slope vanishes
+at zero and the model curvature is constant. Its derivative has
+order $\rho-3$. The impact coordinate is submersive and the selected
+direction has nonzero speed, so the order of $W_i$ in $\xi$ is
+exactly $\rho-3$. Along a direction where its leading term is nonzero,
+\eqref{eq:powerbound} gives $L(\rho-3)\ge\ell-N$.
+For $\ell\le N$ the bound is automatic, and a flat return has
+$\rho=\infty$ by Theorem~\ref{th:period}(1). This proves
+Theorem~\ref{th:contact}.
 
 \subsection{Near returns}
 On a compact subset of the regular domain of $\B^q$, fix a smooth
@@ -2667,7 +2871,7 @@ order $l$ nonzero, by evaluating the nonzero homogeneous derivative
 polynomial. Shrink a coordinate box to have that derivative of absolute
 value at least $c>0$. In a line slice in the chosen direction a set
 where $|g|\le\eta$ of length $m>0$ contains $l+1$ points separated by
-at least $m/(3l)$: each greedy choice removes length at most
+at least $m/(3l)$, since each greedy choice removes length at most
 $2m/(3l)$. The divided difference on these points is bounded by
 $(l+1)\eta(3l/m)^l$ and equals the $l$th derivative somewhere divided
 by $l!$, by subtracting the interpolation polynomial and applying
@@ -2685,9 +2889,432 @@ of radius $c_0\epsilon^{1/l}$, of measure at least
 $c_1\epsilon^{2/l}$. The orders $l$ are unbounded.
 This completes Theorem~\ref{th:period}.
 
+\section{Counting the turns}\label{sec:spectrum}
+
+At an arbitrary periodic state even the sign of the action is
+unrestricted. At a reducible osculating word both the action and the
+length can be read from a cyclic list of angles. We work in scaled
+coordinates until the last step.
+
+\subsection{Deleting a balanced block}
+Keep the actual centers, impact points and sides, replacing the
+mirrors by their osculating supports. The reflection law is unchanged.
+Whenever a balanced block is removed, the cut centers on either side
+agree. A join between the remaining hits is assigned the positive
+counterclockwise angle on the common circle. Such a join need not be a
+physical first flight. Its angle is strictly between $0$ and $2\pi$.
+Indeed the two points cannot coincide, as then an outgoing velocity
+would equal an incoming velocity at the same boundary point, contrary
+to the solid side. This applies also when we close the removed block
+on itself. On the original itinerary these assigned angles are exactly
+the flight angles by the first-hit condition.
+
+In a closed balanced block choose a common origin on the line of
+height zero in parallel coordinates, or the common center of the circles.
+The contribution
+\[
+              \sum_i(C_{i-1}-C_i)\times P_i
+\]
+is independent of translation of the origin, by closure. It vanishes
+on the block. Indeed, opposite signs at a line have opposite horizontal
+shifts at the same height. On a circle they give opposite cross products
+at the same radius and distance of the centers from the origin. Deleting
+blocks proves vanishing on the whole word. By cyclic summation in
+\eqref{eq:action}, the action is therefore half the length.
+
+For a single balanced block let $r_i$ be the argument of $P_i-C_{i-1}$
+relative to the upward vertical for horizontal lines, or to the radius
+vector $C_{i-1}$ from the common origin for circles. Use $-\pi<r_i<\pi$.
+Transversality excludes $0$ and $\pm\pi$. The outgoing radius has
+relative argument $-r_i$ in the outgoing frame, by the reflection
+formulas of Section~\ref{sec:examples}. The frame at departure is the
+frame at the next arrival. Opposite visits to a support give opposite
+$r_i$, since the height or center distance is constant. Thus the
+positive angle to the next hit is
+\[
+ r_i+r_{i+1}+2\pi\,\mathbf 1_{\{r_i+r_{i+1}<0\}},
+\]
+where no adjacent sum is zero. The total is $2\pi m$ with $m$ the
+number of negative adjacent sums. A negative entry of maximum absolute
+value forces two negative sums, and its positive mate forces two
+positive ones. In particular a two-letter block cannot occur.
+
+For a word with more than one block split off a balanced block and
+close both parts. Only two joins are exchanged. The two sums of these
+two angles agree modulo $2\pi$, since the starting and ending radii
+on their common circle are the same two pairs in different matchings.
+Both sums lie in $(0,4\pi)$, so the turn count changes by at most one
+from the sum of the two counts. Induction gives $2\le m\le q-2$,
+in fact $3\le m\le q-3$ whenever a proper balanced block is split off.
+Rescaling gives \eqref{eq:spectrum}.
+
+\subsection{Realizing every count}
+Take the levels or radii of Section~\ref{sec:examples}. Each magnitude
+$|r|$ is distinct, equal to $\arcsin a_j$ or to $\gamma_j$ there.
+Relabel them in increasing order of magnitude. A signed index now
+indicates the sign of $r$, so that a negative index gives a positive
+shift in the cut coordinate $x$ used there. For $q=2k$, use the cyclic
+list beginning with $-k,1$ and continuing with the pairs $j,-(j-1)$
+in increasing order $2\le j\le k$. For example, at $k=4$ the list is
+\begin{equation}\label{eq:cycle}
+       -4,\ 1,\quad 2,-1,\quad 3,-2,\quad 4,-3 .
+\end{equation}
+We may reverse both signs of any label. Each adjacent sum takes its
+sign from the larger magnitude. The two occurrences of $k$ decide
+four edges, two negative. For $2\le j<k$, the occurrence originally
+written $j$ decides two edges and the occurrence written $-j$ decides
+none. Label $1$ decides none. Hence reversing any subset of the pairs
+$2,\ldots,k-1$ gives every even count from $2$ to $2k-2$.
+For $k\ge3$, interchange the \emph{magnitudes} assigned to $1$ and
+$2$. Now the two occurrences of label $1$ decide one edge each,
+label $2$ decides none and the larger labels are unaffected. This
+gives all odd counts from $3$ to $2k-3$.
+
+We check that the change of order does not introduce an early hit.
+Draw a chord between the two occurrences of each label on the cyclic
+list. The crossing graph is connected, since the chords for $j,j+1$
+cross for $1\le j<k$. Thus no proper nonempty cyclic interval consists
+of complete pairs. At a cut the set $S$ of labels seen exactly once
+determines the coordinate $2\sum_{j\in S}\epsilon_j p_j$, where
+$\epsilon_j$ is the sign of the first shift of label $j$ and $p_j$
+is its positive size before doubling. Distinct cuts have distinct
+sets, since equal sets would enclose complete pairs. They therefore
+have distinct centers by the digit argument of Section~\ref{sec:examples}.
+In the circular case the span of all cuts is at most $2\sum b_j<1.05$
+before adjoining the two possible hit offsets, so there is no wraparound.
+
+A hit at label $j$ has coordinate
+$2\sum_{h\in H}\epsilon_h p_h+\epsilon_j p_j$, where $H$ is the
+common part of the two adjacent cut sets. As before, an incidence
+from any cut forces its set to be $H$ or $H\cup\{j\}$ by the digit
+test. These are exactly the two adjacent cuts. In particular the two
+hits on one support are distinct, since its two occurrences have
+different adjacent pairs of cuts. The construction by disjoint islands
+now applies unchanged. It gives an open set of primitive returns in
+each case. The integer count is locally constant by continuity of the
+flight angles.
+
+\subsection{Prescribing the finite order}
+In the parallel realization fix $l\ge2$ and take $2m>l+1$ in
+\eqref{eq:oval}, using $m$ here just for the oval exponent. At one hit
+only, shear the oval by
+\[
+                    (s,h)\longmapsto(s,h+\eta s^{l+1})
+\]
+with $\eta\ne0$ sufficiently small. All positions and tangents on the
+reference itinerary persist. Transversality near each endpoint and
+compact clearance elsewhere preserve first hits. The boundary is
+analytic, with the same osculating lines and hence the same action.
+
+In the changed chart the lower graph has leading term $\eta s^{l+1}$.
+Relative to the line the position error has order at least $l+1$,
+whereas the tangent angle changes by $(l+1)\eta s^l$ to leading order.
+Rotating the tangent by an angle $\delta$ rotates the reflected unit
+radius by $2\delta$ at fixed position, so the derivative in this angle
+is nonzero. The linear part of the hit coordinate $s$ is nonzero by
+submersivity. This gives a nonzero term of degree $l$ in the changed
+center map. All other maps agree with the model through degree $l$,
+and their invertible linear parts preserve the term under composition.
+The model return is the identity, so the order is exactly $l$. This
+completes Theorem~\ref{th:spectrum}.
+
+\begin{cor}\label{cor:sublevel}
+For every even $q\ge4$ and integer $l\ge2$, the local exponent $1/l$
+for the measure of near returns at a return of order $l$ cannot be
+increased uniformly over analytic tables, even at a fixed field and
+a fixed one of the actions in \eqref{eq:spectrum}.
+\end{cor}
+\begin{proof}
+The directional derivative argument in Section~\ref{sec:uniform}
+gives the upper bound $O(\epsilon^{1/l})$ on a sufficiently small box.
+In the preceding construction take the sheared hit first. Use coordinates
+$(s,t)$ centered at the state, with $s$ its actual hit coordinate.
+The displacement in center coordinates is
+\[
+             O\bigl(|s|^l+|(s,t)|^{2m-1}\bigr).
+\]
+Indeed the first reflection differs from the line reflection at the
+same input center by $O(|s|^l)$, since the implicit change in position
+is $O(|s|^{l+1})$ and the change in slope is $O(|s|^l)$. The subsequent
+maps are locally Lipschitz and agree with their line models through
+degree $2m-2$. Thus in every neighborhood the near-return set contains,
+for small $\epsilon$, a rectangle of side lengths
+$c\epsilon^{1/l}$ and $c\epsilon^{1/(2m-1)}$ for sufficiently small
+$c>0$. Its measure is bounded below by a constant times the product.
+Letting $m$ be arbitrarily large precludes any larger common exponent.
+\end{proof}
+
+\subsection{An obstruction from simple connectivity}\label{sec:topology}
+In a single pencil the velocity on every flight has the same projection
+on a suitable vector field at a given point. This determines a direction
+in which the winding number can only decrease. We use this observation
+also for a block closed by a fictitious arc.
+
+\begin{cor}\label{cor:simple}
+On a simply connected table a regular return with reducible osculating
+word must use more than one pencil and satisfy
+\[
+                    q\ge12,\qquad 3\le m\le q-3
+\]
+in \eqref{eq:spectrum}. In particular, for $q=4,6,8,10$ such tables have
+the order, nullity and near-return bounds of Theorem~\ref{th:period}(3)
+with the same $\Nm(q)$, without convexity.
+\end{cor}
+\begin{proof}
+For a physical closed path the winding number vanishes in the open
+exterior of a simply connected table. Indeed for any such exterior
+point we can round each impact inside its one-sided chart, producing
+a loop in the table without changing the index.
+
+\paragraph{Index of a closed block.}
+Consider a closed balanced block in one pencil. Count crossings with
+multiplicity, perturbing the counting segment or ray to miss all
+vertices. For a directed segment from $X$ to $Y$, each crossing with
+positive determinant of the segment direction and the flight velocity
+contributes $+1$ to $I(X)-I(Y)$, where $I$ denotes the block index.
+For a ray take $I(Y)=0$ at infinity. For
+horizontal lines translate all centers to height zero. Since the
+horizontal velocity is $-y$ at height $y$, the index is nonnegative
+everywhere off the trace. Count upwards from positive height and
+downwards from negative height, then use local constancy. At a positive
+impact level the visit with solid below gives \emph{positive} index
+just in the solid, and at a negative level the visit with solid above
+does so. In fact the projection onto the horizontal axis has the same
+nonzero derivative on both incident arcs at the hit. They give a graph
+across the hit lying on the table side of the support locally, even
+for a fictitious joining arc. Hence a ray from the solid sufficiently
+near the hit has at least one crossing, and every crossing contributes
+$+1$.
+
+For concentric circles let $d$ be the common center distance from the
+origin. At $r=|X|>0$ we have
+\[
+           X\times\dot X=X\cdot(X-C)=(r^2+1-d^2)/2 .
+\]
+Where this is positive count along the outward radial ray. Where it is
+negative, $d>1$ and the index at the origin is zero. Indeed, on each
+flight the argument relative to the center direction is a continuous
+branch $\arg(d+e^{\im t})$ in $(-\pi/2,\pi/2)$. Summing the changes
+gives the sum over hits of the incoming relative argument minus the
+outgoing one. At a hit the arguments are $\sigma_i\alpha_i$ and
+$-\sigma_i\alpha_i$, with $\sigma_i=\pm1$ and $0<\alpha_i<\pi/2$.
+Thus $2\pi I(0)=\sum_i2\sigma_i\alpha_i=0$ by balance.
+Counting along the inward segment gives $I(X)-I(0)$, again with
+positive crossing signs. Local constancy
+covers the exceptional radii off the trace. Just as for lines, the
+index is positive near a hit on its solid side if the solid is inside
+for positive angular velocity, or outside for negative angular velocity.
+Here the polar angle is the local graph coordinate. Since the wall
+and its osculating support have the same tangent, we can in each case
+use any sufficiently small open sector strictly on their common
+solid side. No arc of the wall has to coincide with the support.
+
+Call the visits giving this positive crossing count \emph{selected}.
+At every support except possibly one, one visit of each opposite pair
+is selected. The exception is the level or radius where the projection
+vanishes. A balanced block must use at least two supports, since on a
+single support there would be adjacent inverse visits. Thus some hit
+is selected. This excludes the whole path being in one pencil, and
+the stronger turn bounds follow from the proper splitting in
+Section~\ref{sec:spectrum}.
+
+\paragraph{Two blocks joined on a circle.}
+If $q<12$, deleting a first balanced block and closing the remainder
+gives two single-pencil blocks of lengths $4$ and either $4$ or $6$.
+Indeed each part has at least four hits, and a part shorter than eight
+cannot split again. In the cyclic order each part is contiguous.
+The two added closing arcs and the two replaced flights are all on a
+common unit circle bounding a disk $D$. Outside $\overline D$ the index
+of the physical path equals the sum of the two block indices, since
+the difference of the oriented paths is a cycle on that circle.
+Both summands are nonnegative.
+
+We show that the four-hit block has a selected hit at distance at least
+one from the center of $D$.
+Number its hits in order from the added join. The two supports alternate and visits two apart have
+opposite signs. Indeed, there must be two opposite pairs on distinct
+supports and neither pair can be adjacent, even across the join. If either end is selected we are done.
+We show that in all other cases one of the middle hits works.
+
+In the parallel case put the center of $D$ at zero. If the first and
+last signed half-shifts are $a,b$, the four shifts divided by two are
+$a,-b,-a,b$. The middle abscissae are $2a-b,a-2b$. The two squared
+distances to zero minus one are $4a(a-b),4b(b-a)$.
+If $|a|\ge|b|$, the first expression is nonnegative and the second
+support is nonexceptional, since only height zero gives half-shift of
+magnitude one. Thus hit two is selected. If $|b|>|a|$, use hit three.
+
+In the concentric case put the center of $D$ at $(d,0)$ relative to
+the pencil origin. Write $A,B'$ for the arguments of the first and
+last positions relative to their respective incoming center directions,
+in $(-\pi,\pi)$. The four signed half-advances are $A,-B',-A,B'$.
+The middle positions have arguments $2A-B'$ and $A-2B'$.
+By the cosine rule the corresponding squared distances to $(d,0)$
+minus one are
+\[
+ 4d R_2\sin A\sin(A-B'),\qquad 4d R_1\sin B'\sin(B'-A),
+\]
+where $R_i$ is the radius at hit $i$. When $d>1$, both $|A|$
+and $|B'|$ are less than $\pi/2$.
+For $d\le1$ all angular velocities are positive, so both unselected
+end visits have solid outside and negative half-advance.
+Thus $|A-B'|<\pi$ in either case. An exceptional radius is possible
+only for $d>1$, and then $R=\sqrt{d^2-1}$ uniquely maximizes the
+magnitude of the half-advance, since it minimizes
+$(R+(d^2-1)/R)/(2d)$. If $|A|\ge |B'|$, the first displayed quantity
+is nonnegative and the second support is nonexceptional, so hit two
+is selected. Otherwise the second quantity is nonnegative and hit
+three is selected.
+
+Finally, if the selected hit lies on $\partial D$, its support cuts
+$\partial D$ transversely. Each of the two supports already has a
+transverse intersection with this circle at an end of the block, so
+every intersection is transverse. There is therefore an open sector
+in the exterior of the table, strictly on the solid side and outside
+$\overline D$, arbitrarily near the selected hit. Taking a point of
+this sector off both traces gives positive total
+index, a contradiction. The order assertion now follows from
+Theorem~\ref{th:contact}, and the curve and sublevel arguments of
+Sections~\ref{sec:sharp} and \ref{sec:uniform} apply.
+\end{proof}
+
+
+\section{Positive measure without interior}\label{sec:density}
+
+We prove Theorem~\ref{th:density}. A smooth function can be flat on
+a large closed set and vary across its gaps. Thus knowing that every
+hit of a flat return has a circular or straight jet does not by itself
+put a positive length of the wall on any one support. The additional
+information is that the same support must occur twice.
+
+\subsection{Two positions on the same support}
+At a flat $q$-return fix a sequence of balanced block deletions and
+pair the opposite visits within each deleted block. For any such pair
+$i,j$, let $s_i,s_j$ be regular local coordinates of the two hits
+as functions of the initial center. We claim that
+\begin{equation}\label{eq:rank}
+                  \dd s_i\wedge\dd s_j
+             \quad\text{has nonzero Taylor series.}
+\end{equation}
+It suffices to work on the supporting lines and circles, since all
+jets agree with those of this model. Previously erased blocks have
+identity center maps, so the remaining positions are unchanged as
+germs. Use the incoming center at the start of the block as coordinates.
+On lines take the horizontal coordinates of the hits, and on circles
+take local lifts of their polar angles. The two coordinates have the
+same coefficient one on the horizontal center coordinate or the
+center angle. Their difference is a sum of full signed shifts between
+them, up to an additive multiple of $2\pi$ in the circular case.
+Indeed the two endpoint half-shifts cancel by opposition.
+
+For lines this difference is $2\sum_c n_c\sqrt{1-(v-c)^2}$ for integers
+$n_c$. For circles its exponential with factor $\im$ is
+$\prod_R\lambda_R^{n_R}$, with the multipliers of Section~\ref{sec:alg}.
+A constant is possible only with all exponents zero. By the independence
+in \eqref{eq:quad}, one may conjugate just one square root, or invert
+just one multiplier, fixing all the others. Indeed a proper subgroup
+of the product of the sign groups would be killed by a nonzero linear
+character, making a nonempty product of the radicands square. In the
+circle case each multiplier has infinite order. Zero exponents would
+give the same point with opposite solid sides, which is impossible.
+Hence the difference is a nonconstant analytic function of the other
+center coordinate ($v$ or $d$). Its derivative has nonzero Taylor
+series, proving \eqref{eq:rank} even at a critical value.
+
+\subsection{Density on the boundary and in the section}
+Nonflat periodic points are covered by countably many curves by the
+argument of Section~\ref{sec:sharp}. At flat points the same argument,
+applied to the scalar Jacobian in \eqref{eq:rank} wherever it vanishes,
+discards a null set for each possible paired choice. There are finitely
+many choices per itinerary and a countable atlas suffices. On the
+remaining charts the two impact parameters of a pair are local
+coordinates.
+
+Map each boundary parameter to its unoriented osculating support, viewed
+as the projective class of \eqref{eq:osc}. This map is continuous on
+each smooth piece. Only countably many fibers can have positive length,
+by $\sigma$-finiteness. In the product of two parameter intervals the
+set where the supports agree outside this countable list has measure
+zero by Fubini, since each vertical section has length zero. For the
+listed fibers, almost every point of each is a density point by the
+Lebesgue density theorem. Pulling back in the two impact coordinates
+proves the necessary assertion, since each hit belongs to a pair.
+
+Conversely, suppose all hits of a return with reducible osculating
+word are density points of the specified fibers. Nearby actual hits
+depend submersively on the initial state. The preimage of each fiber
+has density one there, by using the impact parameter as one coordinate
+in a smooth chart. The same holds for the finite intersection. On it
+every hit is on the prescribed support with the prescribed tangent
+and side, the latter by continuity. The selected transverse branches
+are the model branches by local uniqueness. Their composition fixes
+the center by reduction and hence fixes the state by the incoming chart.
+For least period $q$ we may shrink the neighborhood to exclude earlier
+returns by continuity. This proves sufficiency.
+
+\subsection{A smooth example}
+In the parallel example replace the islands by small ellipses, each
+tangent to its intended line from the solid side, with unequal axes.
+In local coordinates let $h=g(s)$ be the lower analytic graph of an
+ellipse near its contact at zero, with $g(0)=g'(0)=0$. In an interval
+$[-a,a]$ strictly inside this chart choose a closed nowhere dense
+perfect set $K$ containing the endpoints and having density one at
+zero. For instance, on each interval $[2^{-j-1}a,2^{-j}a]$, $j\ge0$,
+retain a Cantor set containing its endpoints and losing at most the
+fraction $2^{-j-2}$ of its length. Reflect and adjoin zero. The
+geometric tail bound gives the asserted density.
+
+Replace $g$ by zero on $K$ and on each gap $(u,v)$ by
+\[
+                   g(s)\exp\!\left(-\frac1{(s-u)(v-s)}\right).
+\]
+On each of the two adjacent outer intervals join zero to the original
+graph by multiplying $g$ by a smooth step flat at both ends and
+analytic inside, for instance $b(t)/(b(t)+b(1-t))$ with $b$ from
+Section~\ref{sec:examples} and $t$ increasing affinely from zero to one
+away from $K$. The replacement is smooth and flat on $K$. Indeed each
+fixed derivative on a gap is bounded by a constant times a fixed power
+of $1/((s-u)(v-s))$ times the same exponential, hence tends uniformly
+to zero at the closed set. Successive differentiation there follows
+by the mean value theorem. The new graph lies between zero and $g$,
+so the first-hit argument is unchanged.
+
+Each reference hit is now a density point of its line fiber. The
+primitive return set has positive measure by sufficiency. No island
+contains a line or circle arc. On a gap or joining interval such an
+arc would extend by analyticity to the whole interval, where flatness
+at one end forces a line, contrary to positivity inside. The rest of
+the ellipse has nonconstant curvature and $K$ contains no interval.
+Only the outer circle supplies actual circular arcs, all with the same
+side. The open-set assertion of Theorem~\ref{th:period} excludes an
+open set of returns. This finishes Theorem~\ref{th:density}.
+
+
+\newpage
+\section*{Scope of verification}
+
+\paragraph{Formal verification.}
+For Theorem~\ref{th:period}(2), Lean~4 proves that there are no regular
+one-returns. For the disk $|X|<r$ with $0<r<R_L$ it proves that the
+section and flow dimensions are one and two for every $q\ge2$.
+Translation gives the same dimensions for any disk of that radius.
+It also proves primitive disk itineraries, center cycles on the
+complete supports of Section~\ref{sec:examples} and the arithmetic
+separation of the cuts.
+The passage from those supports to a smooth table with prescribed
+first hits and the action calculation are analytic. Additional results
+include the common-unit argument under coprimality, special polynomial
+invariants, and parity and sign counts assuming a reduction.
+For general tables the formal dimension bounds assume a curve cover
+and the nullity statement concerns the center image. The chartwise Liouville
+measure argument is given here. No full theorem in the introduction
+is claimed as formalized. In particular the divisor classification,
+formal-path theorem, general finite-order and measure results, and
+Theorems~\ref{th:contact}--\ref{th:density} rely on the proofs above.
+
 \paragraph{Computational verification.}
 For $2\le k\le6$ the companion script \texttt{verify/verify.py} checks
-both reference itineraries of Section~\ref{sec:examples} exactly,
+the two lists in Section~\ref{sec:examples} by exact arithmetic,
 including all hit-to-circle incidences, separation from every nonincident
 circle and the scaled action $\pi k$. It samples one displaced center
 per itinerary and two auxiliary four-hit configurations on $15\times15$
@@ -2703,12 +3330,13 @@ coordinates in \eqref{eq:shift}, the equal-pole projective map, the
 local discriminants, the reflection differential and \eqref{eq:extreme}.
 For Appendix~\ref{app:direction} the script derives \eqref{eq:Xi} and
 checks the two $a=2$ rows, the spiral coefficients $E_3,E_4,E_5$ and
-the mixed derivative of \eqref{eq:spiral}. The proofs do not depend
-on these checks.
+the mixed derivative of \eqref{eq:spiral}. The script also tests a stronger square-freeness property
+than the nonsquareness needed in Section~\ref{sec:four}. None of the
+proofs depends on these checks.
 
 \appendix
-\section[Direct single-reflection Laurent analysis of rational direction fields]
-{Direct single-reflection Laurent analysis\\of rational direction fields}
+\section[Single reflections and rational direction fields]
+{Single reflections and rational direction fields}
 \label{app:direction}
 
 The proof of Theorem~\ref{th:words} uses only the two offset identities
@@ -2724,7 +3352,7 @@ offsets of both $A$ and $M$.
 
 At a generic center the tangent direction determines the unit normal up
 to two choices, the position by subtracting that normal, and the graph
-slope. All later jets are algebraic over these data: the slope is
+slope. All later jets are algebraic over these data, since the slope is
 algebraic over the two position coordinates by the dimension count
 (the tangent data through first order are finite over the center).
 Differentiate its separable equation along the graph, then iterate.
@@ -2749,7 +3377,7 @@ transcendence conditions, being algebraic over the input center, and
 their integral curve is uniquely determined by $\Xi$.
 
 It follows that the limiting output mark is tangent to its restored
-graph. Its direction is $\Xi(C_+)$: clear denominators in the two
+graph. To see that its direction is $\Xi(C_+)$, clear denominators in the two
 offset identities for the individual graph before specializing.
 More explicitly take the numerator of the direction equation at
 $P+n$ modulo $n\cdot t=0$, $n\cdot n=1$. Both coefficients in the
@@ -2836,7 +3464,7 @@ both variables, so all the one-variable coefficients are regular
 there, while $C_Y/C$ has a simple pole. A constant already gives
 the conclusion. Eliminating $V$ gives
 $U(AC-4)=6f+3Ah$, so the same argument at $A=0$ gives
-$(g/f)'=0$. By reality the translations agree: indeed the second
+$(g/f)'=0$. The translations agree by reality, since the second
 Laurent expansion is the reciprocal of the conjugate first one,
 so $\psi_1=-\overline{\phi_1}/f^2$ and $g=\overline{k}$.
 Translate the origins to obtain $A=Yf,C=Xh$. Then
@@ -2885,13 +3513,18 @@ respectively, by integrating $\dd X/\dd Y=cX/Y$, and $c=0$ is excluded.
 This verifies directly the fifth-order obstruction.
 
 \section*{Author contributions and use of AI}
-Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
+Qian Peng and Peiwei Wu conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, Lean 4 formalization, and manuscript drafting.
 
 \begin{thebibliography}{99}
 
+\bibitem{BN}
+S.~Basu and A.~Mohammad-Nezhad,
+\href{https://doi.org/10.1017/fms.2024.66}{\emph{Improved effective {\L}ojasiewicz inequality and applications}},
+Forum Math. Sigma \textbf{12} (2024), e115, 1--27.
+
 \bibitem{BK}
 N.~Berglund and H.~Kunz,
-\emph{Integrability and ergodicity of classical billiards in a magnetic field},
+\href{https://doi.org/10.1007/BF02183641}{\emph{Integrability and ergodicity of classical billiards in a magnetic field}},
 J. Stat. Phys. \textbf{83} (1996), nos.~1--2, 81--126.
 
 \bibitem{Bh}
@@ -2909,6 +3542,11 @@ M.~Bialy and A.~E.~Mironov,
 \href{https://doi.org/10.1088/1751-8113/49/45/455101}{\emph{Algebraic non-integrability of magnetic billiards}},
 J. Phys. A: Math. Theor. \textbf{49} (2016), no.~45, 455101.
 
+\bibitem{BMS}
+M.~Bialy, A.~E.~Mironov and L.~Shalom,
+\href{https://doi.org/10.1016/j.geomphys.2020.103716}{\emph{Magnetic billiards: Non-integrability for strong magnetic field; Gutkin type examples}},
+J. Geom. Phys. \textbf{154} (2020), 103716.
+
 \bibitem{Ca}
 K.~G.~Callis,
 \emph{Absolutely periodic billiard orbits of arbitrarily high order},
@@ -2916,7 +3554,7 @@ K.~G.~Callis,
 
 \bibitem{Gl}
 A.~Glutsyuk,
-\emph{On 4-reflective complex analytic planar billiards},
+\href{https://doi.org/10.1007/s12220-016-9679-x}{\emph{On 4-reflective complex analytic planar billiards}},
 J. Geom. Anal. \textbf{27} (2017), no.~1, 183--238.
 
 \bibitem{GP}
@@ -2931,8 +3569,8 @@ J. Mod. Dyn. \textbf{6} (2012), no.~3, 287--326.
 
 \bibitem{Iv}
 V.~Ya.~Ivrii,
-\emph{Second term of the spectral asymptotic expansion of the
-Laplace--Beltrami operator on manifolds with boundary},
+\href{https://doi.org/10.1007/BF01086550}{\emph{Second term of the spectral asymptotic expansion of the
+Laplace--Beltrami operator on manifolds with boundary}},
 Funct. Anal. Appl. \textbf{14} (1980), no.~2, 98--106.
 
 \bibitem{PWE}
@@ -2959,18 +3597,18 @@ J. Phys. A: Math. Gen. \textbf{18} (1985), no.~9, 1361--1378.
 
 \bibitem{Ry}
 M.~R.~Rychlik,
-\emph{Periodic points of the billiard ball map in a convex domain},
+\href{https://doi.org/10.4310/jdg/1214443290}{\emph{Periodic points of the billiard ball map in a convex domain}},
 J. Differential Geom. \textbf{30} (1989), no.~1, 191--205.
 
 \bibitem{SV}
 Yu.~Safarov and D.~Vassiliev,
-\emph{The Asymptotic Distribution of Eigenvalues of Partial Differential
-Operators}, Transl. Math. Monogr., vol.~155, Amer. Math. Soc.,
+\href{https://doi.org/10.1090/mmono/155}{\emph{The Asymptotic Distribution of Eigenvalues of Partial Differential
+Operators}}, Transl. Math. Monogr., vol.~155, Amer. Math. Soc.,
 Providence, RI, 1997.
 
 \bibitem{Vo}
 Ya.~B.~Vorobets,
-\emph{On the measure of the set of periodic points of the billiard},
+\href{https://doi.org/10.1007/BF02110371}{\emph{On the measure of the set of periodic points of the billiard}},
 Math. Notes \textbf{55} (1994), no.~5, 455--460.
 
 \bibitem{Wo}
